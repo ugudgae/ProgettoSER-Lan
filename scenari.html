@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102a43">
+  <meta name="description" content="Casi pratici di unicast sconosciuto, broadcast Ethernet e spostamento del dispositivo.">
+  <title>Scenari di rete · LAN Lab</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='14' fill='%23102a43'/%3E%3Cpath d='M12 15h24M12 24h24M12 33h24M17 12v24m14-24v24' stroke='%2356d4c2' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/site.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenuto">Salta al contenuto</a>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="LAN Lab, vai alla panoramica"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><b></b><b></b></span><span>LAN<span class="brand-light">LAB</span><small>OFFICE NETWORK · 01</small></span></a>
+    <nav class="main-nav" aria-label="Navigazione principale"><a href="/">Panoramica</a><a href="/topologia.html">Topologia</a><a href="/cablaggio.html">Cablaggio</a><a href="/frame.html">Frame Ethernet</a><a href="/laboratorio.html">Laboratorio</a><a href="/scenari.html" aria-current="page" class="current">Scenari</a><a href="/confronto.html">Hub vs switch</a></nav>
+    <a class="top-cta" href="/laboratorio.html"><span class="pulse-dot"></span> Laboratorio <span aria-hidden="true">↗</span></a>
+  </header>
+  <main id="contenuto"><section class="section scenarios-section" id="scenari">
+      <div class="section-heading compact-heading"><div><div class="section-kicker">06 — TRE IMPREVISTI</div><h2>La rete, quando<br><em>qualcosa cambia.</em></h2></div><p class="heading-copy">Un buon progetto sa anche prevedere il comportamento degli apparati quando la destinazione non è nota, arriva un broadcast o un dispositivo si sposta.</p></div>
+      <div class="scenario-tabs" role="tablist" aria-label="Scegli uno scenario"><button class="scenario-tab active" role="tab" aria-selected="true" aria-controls="scenario-panel" id="tab-unknown" data-scenario="unknown"><span>CASO A</span>Destinazione sconosciuta <i>↗</i></button><button class="scenario-tab" role="tab" aria-selected="false" aria-controls="scenario-panel" id="tab-broadcast" data-scenario="broadcast"><span>CASO B</span>Frame broadcast <i>↗</i></button><button class="scenario-tab" role="tab" aria-selected="false" aria-controls="scenario-panel" id="tab-move" data-scenario="move"><span>CASO C</span>Dispositivo cambia porta <i>↗</i></button></div>
+      <article class="scenario-panel" id="scenario-panel" role="tabpanel" aria-labelledby="tab-unknown" aria-live="polite"><div class="scenario-visual" id="scenario-visual"><div class="mini-net"><span class="mini-host source-host" id="scenario-source">PC-A</span><span class="mini-link" id="mini-link-a"></span><span class="mini-switch">SW1<small>MAC table</small></span><span class="mini-link" id="mini-link-b"></span><span class="mini-host target-host" id="scenario-target">MAC ?</span><span class="flood-wave flood-one"></span><span class="flood-wave flood-two"></span><span class="flood-wave flood-three"></span></div><span class="visual-caption" id="scenario-visual-caption">UNA DESTINAZIONE · PORTE NON INGRESSO</span></div><div class="scenario-copy"><span class="case-tag" id="scenario-case">CASO A · UNKNOWN UNICAST</span><h3 id="scenario-title">Se il MAC non c'è, lo switch non indovina.</h3><p id="scenario-description">PC-A invia un frame verso un MAC destinazione che SW1 non ha ancora imparato. Se la destinazione è unicast sconosciuto, lo switch effettua flooding su tutte le porte della stessa VLAN, tranne quella da cui il frame è arrivato.</p><div class="scenario-rule"><span>REGOLA DI FORWARDING</span><strong id="scenario-rule-text">Source MAC → learning. Destination MAC non trovato → flood, esclusa la porta d'ingresso.</strong></div><button class="scenario-action" id="scenario-action" type="button">Mostra la decisione <span aria-hidden="true">↗</span></button></div></article>
+      <div class="boundary-note"><span>ⓘ</span><p><strong>Un solo dominio di broadcast, nello schema proposto.</strong> Non sono disegnate VLAN o router: in una rete reale si possono segmentare i domini con VLAN e limitarli a livello 3. Un frame broadcast non viene inoltrato indiscriminatamente oltre il router.</p></div>
+    </section></main>
+  <footer class="site-footer"><a class="brand footer-brand" href="/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><b></b><b></b></span><span>LAN<span class="brand-light">LAB</span><small>RETI · PROGETTAZIONE DIDATTICA</small></span></a><p>Schema didattico basato sul brief “Progetta una LAN Ethernet”.<br>I MAC abbreviati e Server-1 sono esempi illustrativi.</p><span class="footer-version">LAN DESIGN NOTEBOOK <span>·</span> 2026</span></footer>
+</body>
+</html>

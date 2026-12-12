@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102a43">
+  <meta name="description" content="Scheda tecnica dei mezzi trasmissivi: Cat. 6, Cat. 6A e fibra ottica.">
+  <title>Cablaggio LAN · LAN Lab</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='14' fill='%23102a43'/%3E%3Cpath d='M12 15h24M12 24h24M12 33h24M17 12v24m14-24v24' stroke='%2356d4c2' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/site.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenuto">Salta al contenuto</a>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="LAN Lab, vai alla panoramica"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><b></b><b></b></span><span>LAN<span class="brand-light">LAB</span><small>OFFICE NETWORK · 01</small></span></a>
+    <nav class="main-nav" aria-label="Navigazione principale"><a href="/">Panoramica</a><a href="/topologia.html">Topologia</a><a href="/cablaggio.html" aria-current="page" class="current">Cablaggio</a><a href="/frame.html">Frame Ethernet</a><a href="/laboratorio.html">Laboratorio</a><a href="/scenari.html">Scenari</a><a href="/confronto.html">Hub vs switch</a></nav>
+    <a class="top-cta" href="/laboratorio.html"><span class="pulse-dot"></span> Laboratorio <span aria-hidden="true">↗</span></a>
+  </header>
+  <main id="contenuto"><section class="section physical-section" id="livello-fisico">
+      <div class="section-heading compact-heading"><div><div class="section-kicker">03 — IL LIVELLO FISICO</div><h2>Il mezzo giusto.<br><em>Per ogni tratta.</em></h2></div><p class="heading-copy">Distanza, banda e costo guidano la scelta. Specifica di riferimento: Ethernet su doppino fino a 100 m di canale; fibra 10G secondo transceiver e tipo di fibra, spesso ben oltre un edificio.</p></div>
+      <div class="cable-table-wrap"><table class="cable-table"><thead><tr><th>TRATTA</th><th>MEZZO</th><th>VELOCITÀ</th><th>LIMITE / NOTA</th><th>PERCHÉ</th></tr></thead><tbody>
+        <tr><td><span class="row-index">01</span><strong>PC → switch area</strong></td><td><span class="cable-chip copper">CAT. 6 UTP</span></td><td><strong>1 Gbit/s</strong><small>per porta host</small></td><td>Fino a 100 m di canale</td><td>Economico, semplice da terminare, adeguato all'utente standard.</td></tr>
+        <tr><td><span class="row-index">02</span><strong>Server → core</strong></td><td><span class="cable-chip cat6a">CAT. 6A UTP</span></td><td><strong>10 Gbit/s</strong><small>link dedicato*</small></td><td>Fino a 100 m a 10GBASE-T</td><td>Capacità per traffico server; Cat. 6A offre margine alle alte frequenze.</td></tr>
+        <tr><td><span class="row-index">03</span><strong>Accesso → core</strong></td><td><span class="cable-chip fiber">FIBRA OTTICA</span></td><td><strong>10 Gbit/s</strong><small>uplink SFP+</small></td><td>Dipende da fibra e ottica</td><td>Backbone veloce, immune ai disturbi elettromagnetici e scalabile.</td></tr>
+      </tbody></table></div><p class="table-footnote">* Il brief propone Cat. 6A a 10G per il server; in esercizio verificare modello NIC, tipo di interfaccia e distanza. Se i server sono più di uno, dimensionare porte e banda del core di conseguenza.</p>
+      <div class="physical-callout"><span class="callout-mark">!</span><p><strong>Attenzione alla distanza.</strong> Il canale in rame Ethernet è normalmente limitato a 100 m, inclusi patch cord. La fibra non ha un unico limite: multimodale o monomodale e ricetrasmettitori scelti determinano il budget ottico.</p><span class="callout-side">LA DISTANZA<br>È UN REQUISITO</span></div>
+    </section></main>
+  <footer class="site-footer"><a class="brand footer-brand" href="/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><b></b><b></b></span><span>LAN<span class="brand-light">LAB</span><small>RETI · PROGETTAZIONE DIDATTICA</small></span></a><p>Schema didattico basato sul brief “Progetta una LAN Ethernet”.<br>I MAC abbreviati e Server-1 sono esempi illustrativi.</p><span class="footer-version">LAN DESIGN NOTEBOOK <span>·</span> 2026</span></footer>
+</body>
+</html>

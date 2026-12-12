@@ -32,6 +32,7 @@ document.querySelectorAll('.frame-field').forEach(button => button.addEventListe
   document.querySelector('#frame-explain-text').textContent = text;
 }));
 
+if (document.querySelector('#sim-next')) {
 const traceSteps = [
   { sw: 'SW1', ingress: 'Fa0/3', source: 'AA:AA:…', dest: 'CC:CC:…', learned: ['AA:AA:…', 'Fa0/3'], action: 'Learning AA + flooding', kind: 'flood', node: 'sw1', title: 'SW1 apprende PC-A; destinazione ignota.', detail: 'Il frame entra da Fa0/3. SW1 registra AA:AA… → Fa0/3. Cerca CC:CC…: tabella vuota, quindi fa flooding sulle porte della VLAN tranne Fa0/3, compreso l’uplink verso il core.', tag: 'LEARNING + FLOODING' },
   { sw: 'SW-CORE', ingress: 'Gi1/0/1', source: 'AA:AA:…', dest: 'CC:CC:…', learned: ['AA:AA:…', 'Gi1/0/1'], action: 'Learning AA + flooding', kind: 'flood', node: 'core', title: 'Il core impara PC-A e propaga il frame.', detail: 'Il frame raggiunge Gi1/0/1 dal ramo SW1. Anche il core impara AA:AA… su questa porta. CC:CC… non è noto: il frame viene inoltrato sugli altri segmenti della VLAN, incluso il link server.', tag: 'LEARNING + FLOODING' },
@@ -99,6 +100,7 @@ function resetSim() {
 }
 document.querySelector('#sim-next').addEventListener('click', advance);
 document.querySelector('#sim-reset').addEventListener('click', resetSim);
+}
 
 const scenarios = {
   unknown: {
@@ -142,7 +144,8 @@ document.querySelectorAll('.scenario-tab').forEach((tab, index, tabs) => tab.add
   if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return;
   e.preventDefault(); const shift = e.key === 'ArrowRight' ? 1 : -1; tabs[(index + shift + tabs.length) % tabs.length].focus(); tabs[(index + shift + tabs.length) % tabs.length].click();
 }));
-document.querySelector('#scenario-action').addEventListener('click', e => {
+const scenarioAction = document.querySelector('#scenario-action');
+if (scenarioAction) scenarioAction.addEventListener('click', e => {
   const mode = e.currentTarget.dataset.mode;
   const waves = [...document.querySelectorAll('.flood-wave')];
   const links = [...document.querySelectorAll('.mini-link')];

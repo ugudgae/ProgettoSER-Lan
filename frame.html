@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102a43">
+  <meta name="description" content="Campi del frame Ethernet e spiegazione di MAC, EtherType, payload e FCS.">
+  <title>Frame Ethernet · LAN Lab</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='14' fill='%23102a43'/%3E%3Cpath d='M12 15h24M12 24h24M12 33h24M17 12v24m14-24v24' stroke='%2356d4c2' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/site.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenuto">Salta al contenuto</a>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="LAN Lab, vai alla panoramica"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><b></b><b></b></span><span>LAN<span class="brand-light">LAB</span><small>OFFICE NETWORK · 01</small></span></a>
+    <nav class="main-nav" aria-label="Navigazione principale"><a href="/">Panoramica</a><a href="/topologia.html">Topologia</a><a href="/cablaggio.html">Cablaggio</a><a href="/frame.html" aria-current="page" class="current">Frame Ethernet</a><a href="/laboratorio.html">Laboratorio</a><a href="/scenari.html">Scenari</a><a href="/confronto.html">Hub vs switch</a></nav>
+    <a class="top-cta" href="/laboratorio.html"><span class="pulse-dot"></span> Laboratorio <span aria-hidden="true">↗</span></a>
+  </header>
+  <main id="contenuto"><section class="section frame-section" id="frame">
+      <div class="frame-intro"><div><div class="section-kicker">04 — DENTRO ETHERNET</div><h2>Il frame ha<br><em>un indirizzo.</em></h2><p class="section-lead">PC-A invia dati a Server-1. Se sono nella stessa VLAN, prima deve conoscere il MAC del server: una richiesta ARP risolve l'indirizzo IPv4 nel MAC di destinazione.</p></div><div class="frame-callout"><span class="mini-label">MAC ADDRESS</span><strong>48 <small>bit</small></strong><p>Indirizzo di livello 2 dell'interfaccia Ethernet.</p><span class="callout-arrow">↘</span></div></div>
+      <div class="frame-visual"><div class="frame-ruler"><span>FRAME ETHERNET II · CAMPI PRINCIPALI</span><span>DA SINISTRA A DESTRA →</span></div><div class="frame-bar" role="group" aria-label="Campi di un frame Ethernet"><button class="frame-field field-dest active" data-field="dest" aria-pressed="true"><span class="field-number">01</span><strong>Destination<br>MAC</strong><small>6 byte · 48 bit</small><span class="field-value">CC:CC:…</span></button><button class="frame-field field-source" data-field="source" aria-pressed="false"><span class="field-number">02</span><strong>Source<br>MAC</strong><small>6 byte · 48 bit</small><span class="field-value">AA:AA:…</span></button><button class="frame-field field-type" data-field="type" aria-pressed="false"><span class="field-number">03</span><strong>Type /<br>Payload</strong><small>EtherType · dati</small><span class="field-value">0x0800 · IPv4</span></button><button class="frame-field field-fcs" data-field="fcs" aria-pressed="false"><span class="field-number">04</span><strong>FCS</strong><small>4 byte · CRC-32</small><span class="field-value">controllo errori</span></button></div><div class="frame-explainer" aria-live="polite"><span class="explain-line"></span><span class="explain-key" id="frame-explain-key">DESTINATION MAC</span><p id="frame-explain-text">Indica l'interfaccia destinataria sul segmento Ethernet. Se il MAC non è ancora noto, ARP può avviare una richiesta broadcast per scoprirlo.</p></div><p class="frame-footnote">Indirizzi AA:AA… e CC:CC… sono abbreviazioni didattiche, non indirizzi reali. I campi mostrati sono quelli richiesti dal progetto.</p></div>
+    </section></main>
+  <footer class="site-footer"><a class="brand footer-brand" href="/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><b></b><b></b></span><span>LAN<span class="brand-light">LAB</span><small>RETI · PROGETTAZIONE DIDATTICA</small></span></a><p>Schema didattico basato sul brief “Progetta una LAN Ethernet”.<br>I MAC abbreviati e Server-1 sono esempi illustrativi.</p><span class="footer-version">LAN DESIGN NOTEBOOK <span>·</span> 2026</span></footer>
+</body>
+</html>

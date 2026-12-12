@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102a43">
+  <meta name="description" content="Simulatore interattivo del MAC learning, flooding e forwarding fra PC-A e Server-1.">
+  <title>Simulatore Ethernet · LAN Lab</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='14' fill='%23102a43'/%3E%3Cpath d='M12 15h24M12 24h24M12 33h24M17 12v24m14-24v24' stroke='%2356d4c2' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/site.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenuto">Salta al contenuto</a>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="LAN Lab, vai alla panoramica"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><b></b><b></b></span><span>LAN<span class="brand-light">LAB</span><small>OFFICE NETWORK · 01</small></span></a>
+    <nav class="main-nav" aria-label="Navigazione principale"><a href="/">Panoramica</a><a href="/topologia.html">Topologia</a><a href="/cablaggio.html">Cablaggio</a><a href="/frame.html">Frame Ethernet</a><a href="/laboratorio.html" aria-current="page" class="current">Laboratorio</a><a href="/scenari.html">Scenari</a><a href="/confronto.html">Hub vs switch</a></nav>
+    <a class="top-cta" href="/laboratorio.html"><span class="pulse-dot"></span> Laboratorio <span aria-hidden="true">↗</span></a>
+  </header>
+  <main id="contenuto"><section class="section simulator-section" id="simulatore">
+      <div class="section-heading"><div><div class="section-kicker">05 — SEGUI IL FRAME</div><h2>Da PC-A<br><em>al server.</em></h2></div><div class="heading-aside"><span class="sim-status"><i></i> MAC TABLE INIZIALMENTE VUOTA</span><p>Avanza uno step alla volta. Osserva cosa lo switch impara, poi cerca la destinazione e decide dove inoltrare.</p></div></div>
+      <div class="simulator-panel"><div class="simulator-topline"><span class="sim-top-label"><span class="packet-icon">↗</span> LIVE PACKET TRACE</span><span class="protocol-pill">ETHERNET II · VLAN 1 DIDATTICA</span></div>
+        <div class="sim-path" aria-label="Percorso del frame"><div class="sim-endpoint" data-path-node="pca"><span class="endpoint-glyph pc-glyph">PC</span><span><strong>PC-A</strong><small>Fa0/3 · AA:AA…</small></span></div><div class="path-segment"><span class="path-cable">CAT 6 · 1G</span><i></i></div><div class="sim-endpoint" data-path-node="sw1"><span class="endpoint-glyph switch-glyph">SW</span><span><strong>SW1</strong><small>Fa0/3 ↔ Gi0/1</small></span></div><div class="path-segment fiber-segment"><span class="path-cable">FIBRA · 10G</span><i></i></div><div class="sim-endpoint" data-path-node="core"><span class="endpoint-glyph core-glyph">CORE</span><span><strong>SW-CORE</strong><small>Gi1/0/1 ↔ Gi1/0/6</small></span></div><div class="path-segment server-segment"><span class="path-cable">CAT 6A · 10G</span><i></i></div><div class="sim-endpoint" data-path-node="server"><span class="endpoint-glyph server-glyph">SRV</span><span><strong>Server-1</strong><small>CC:CC… · 10G</small></span></div></div>
+        <div class="sim-state-row"><div class="step-count"><span>STEP</span><strong id="step-count">00<span>/04</span></strong></div><div class="step-message" aria-live="polite"><span class="step-tag" id="step-tag">PRONTO</span><strong id="step-title">Frame in attesa</strong><p id="step-detail">La tabella MAC è vuota. Premi “Avanza” per inviare da PC-A un frame IPv4 verso Server-1.</p></div><div class="sim-controls"><button class="button button-quiet" id="sim-reset" type="button">↺ <span>Reset</span></button><button class="button button-primary" id="sim-next" type="button">Avanza <span aria-hidden="true">→</span></button></div></div>
+        <div class="mac-table-grid"><article class="mac-card" id="mac-sw1"><div class="mac-card-head"><span class="mac-chip">SW1</span><strong>MAC ADDRESS TABLE</strong><span class="mac-portcount">8 porte</span></div><div class="mac-table-placeholder">Nessuna voce appresa <span>—</span></div><div class="mac-table-rows" hidden></div></article><article class="mac-card" id="mac-core"><div class="mac-card-head"><span class="mac-chip core-chip">CORE</span><strong>MAC ADDRESS TABLE</strong><span class="mac-portcount">24 porte</span></div><div class="mac-table-placeholder">Nessuna voce appresa <span>—</span></div><div class="mac-table-rows" hidden></div></article></div>
+        <div class="sim-legend"><span><i class="legend-learn"></i> MAC appena appreso</span><span><i class="legend-forward"></i> porta di inoltro</span><span><i class="legend-flood"></i> flooding · tutte tranne ingresso</span></div>
+      </div>
+      <div class="trace-table-wrap"><div class="trace-caption"><span>REGISTRO DEL PERCORSO</span><span id="trace-state">0 / 4 EVENTI</span></div><table class="trace-table"><thead><tr><th>STEP</th><th>SWITCH</th><th>INGRESSO</th><th>SOURCE → DESTINATION</th><th>DECISIONE</th></tr></thead><tbody id="trace-body"><tr class="empty-trace"><td colspan="5">Nessun evento ancora. Avvia la simulazione per popolare il registro.</td></tr></tbody></table></div>
+    </section></main>
+  <footer class="site-footer"><a class="brand footer-brand" href="/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><b></b><b></b></span><span>LAN<span class="brand-light">LAB</span><small>RETI · PROGETTAZIONE DIDATTICA</small></span></a><p>Schema didattico basato sul brief “Progetta una LAN Ethernet”.<br>I MAC abbreviati e Server-1 sono esempi illustrativi.</p><span class="footer-version">LAN DESIGN NOTEBOOK <span>·</span> 2026</span></footer>
+</body>
+</html>

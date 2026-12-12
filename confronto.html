@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102a43">
+  <meta name="description" content="Confronto didattico delle prestazioni Ethernet con hub e switch.">
+  <title>Hub vs switch · LAN Lab</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='14' fill='%23102a43'/%3E%3Cpath d='M12 15h24M12 24h24M12 33h24M17 12v24m14-24v24' stroke='%2356d4c2' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/site.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenuto">Salta al contenuto</a>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="LAN Lab, vai alla panoramica"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><b></b><b></b></span><span>LAN<span class="brand-light">LAB</span><small>OFFICE NETWORK · 01</small></span></a>
+    <nav class="main-nav" aria-label="Navigazione principale"><a href="/">Panoramica</a><a href="/topologia.html">Topologia</a><a href="/cablaggio.html">Cablaggio</a><a href="/frame.html">Frame Ethernet</a><a href="/laboratorio.html">Laboratorio</a><a href="/scenari.html">Scenari</a><a href="/confronto.html" aria-current="page" class="current">Hub vs switch</a></nav>
+    <a class="top-cta" href="/laboratorio.html"><span class="pulse-dot"></span> Laboratorio <span aria-hidden="true">↗</span></a>
+  </header>
+  <main id="contenuto"><section class="section compare-section" id="hub-vs-switch">
+      <div class="compare-top"><div><div class="section-kicker">07 — UNA SCELTA DI PROGETTO</div><h2>Hub o switch?<br><em>Qui la differenza conta.</em></h2></div><div class="compare-callout"><span>54 PC + SERVER</span><strong>Gli hub non sono un'opzione professionale.</strong></div></div>
+      <div class="compare-table-wrap"><table class="compare-table"><thead><tr><th>CHE COSA SUCCEDE</th><th><span class="hub-mark">H</span>HUB · MEZZO CONDIVISO</th><th><span class="switch-mark">↗</span>SWITCH · FORWARDING SELETTIVO</th></tr></thead><tbody><tr><td>La banda</td><td>Condivisa fra tutti gli host.</td><td>Dedicata a ogni link; uplink dimensionato a parte.</td></tr><tr><td>Le collisioni</td><td>Un solo dominio; collisioni con trasmissioni simultanee.</td><td>Un dominio per porta; in full-duplex non ci sono collisioni Ethernet.</td></tr><tr><td>Il duplex</td><td>Half-duplex obbligatorio.</td><td>Full-duplex: trasmissione e ricezione simultanee.</td></tr><tr><td>Il frame</td><td>Ripete i segnali su tutte le porte.</td><td>Impara i MAC e inoltra solo sulla porta necessaria; flood solo se serve.</td></tr><tr><td>La scala</td><td>CSMA/CD e mezzo condiviso peggiorano le prestazioni.</td><td>Prestazioni prevedibili, porte aggiuntive e VLAN configurabili.</td></tr></tbody></table></div>
+      <div class="verdict"><span>VERDETTO DEL TECNICO</span><p>Sostituire switch e core con hub condividerebbe la banda di 54 PC e server: un netto passo indietro per prestazioni e gestione dei guasti.</p><span class="verdict-stamp">SWITCH<br>24 / 7</span></div>
+    </section></main>
+  <footer class="site-footer"><a class="brand footer-brand" href="/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><b></b><b></b></span><span>LAN<span class="brand-light">LAB</span><small>RETI · PROGETTAZIONE DIDATTICA</small></span></a><p>Schema didattico basato sul brief “Progetta una LAN Ethernet”.<br>I MAC abbreviati e Server-1 sono esempi illustrativi.</p><span class="footer-version">LAN DESIGN NOTEBOOK <span>·</span> 2026</span></footer>
+</body>
+</html>
