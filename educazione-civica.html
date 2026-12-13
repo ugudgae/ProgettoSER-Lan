@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102a43">
+  <meta name="description" content="Educazione civica e neutralità della rete: diritti digitali, Internet aperto e collegamenti con il progetto LAN Lab.">
+  <title>Educazione civica · LAN Lab</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='14' fill='%23102a43'/%3E%3Cpath d='M12 15h24M12 24h24M12 33h24M17 12v24m14-24v24' stroke='%2356d4c2' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/site.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenuto">Salta al contenuto</a>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="LAN Lab, vai alla panoramica"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><b></b><b></b></span><span>LAN<span class="brand-light">LAB</span><small>OFFICE NETWORK · 01</small></span></a>
+    <nav class="main-nav" aria-label="Navigazione principale"><a href="/">Panoramica</a><a href="/topologia.html">Topologia</a><a href="/cablaggio.html">Cablaggio</a><a href="/frame.html">Frame Ethernet</a><a href="/laboratorio.html">Laboratorio</a><a href="/scenari.html">Scenari</a><a href="/confronto.html">Hub vs switch</a><a href="/educazione-civica.html" aria-current="page" class="current">Educazione civica</a></nav>
+    <a class="top-cta" href="/laboratorio.html"><span class="pulse-dot"></span> Laboratorio <span aria-hidden="true">↗</span></a>
+  </header>
+  <main id="contenuto" class="civics-page">
+    <section class="civics-hero">
+      <div class="civics-hero-copy">
+        <div class="eyebrow"><span class="eyebrow-line"></span> EDUCAZIONE CIVICA · SISTEMI E RETI</div>
+        <p class="civics-overline">UN PRINCIPIO TECNICO, UN DIRITTO DIGITALE</p>
+        <h1>Internet aperto.<br><span>Scelte consapevoli.</span></h1>
+        <p class="civics-lead">La rete collega dispositivi e persone, ma conta anche come viene trattato il traffico. La neutralità della rete difende un accesso non discriminatorio a siti, applicazioni e servizi.</p>
+        <a class="button button-primary" href="#collegamento-lan">Collegala al progetto LAN <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="civics-hero-art" aria-label="Illustrazione di flussi Internet che procedono senza corsie privilegiate">
+        <div class="civics-grid" aria-hidden="true"></div>
+        <span class="civics-art-label civics-label-top">INTERNET APERTO</span>
+        <div class="civics-lanes" aria-hidden="true"><span><i></i> SITO A</span><span><i></i> APP B</span><span><i></i> NUOVO SERVIZIO</span></div>
+        <div class="civics-core"><span>ISP</span><small>ACCESSO ALLA RETE</small></div>
+        <span class="civics-art-label civics-label-bottom">UN BIT VALE UN BIT</span>
+      </div>
+    </section>
+
+    <section class="civics-section civics-principle">
+      <div class="section-kicker">01 — IL PRINCIPIO</div>
+      <div class="civics-heading">
+        <div><h2>Che cos’è la<br><em>Net Neutrality?</em></h2><p class="section-lead">In base alle slide, è il principio secondo cui il traffico Internet va trattato allo stesso modo, senza discriminare siti, applicazioni o servizi.</p></div>
+        <div class="civics-bit"><strong>1 bit</strong><span>non dovrebbe valere<br>più di un altro per chi accede</span></div>
+      </div>
+      <div class="civics-values">
+        <article><span class="civics-index">A · ACCESSO</span><h3>Informarsi e partecipare</h3><p>Un accesso senza blocchi o rallentamenti selettivi sostiene libertà di espressione e diritto all’informazione.</p></article>
+        <article><span class="civics-index">B · OPPORTUNITÀ</span><h3>Innovare senza permessi</h3><p>Un nuovo servizio può raggiungere gli utenti senza dover comprare una corsia preferenziale dall’operatore.</p></article>
+        <article><span class="civics-index">C · CONCORRENZA</span><h3>Scegliere davvero</h3><p>Servizi grandi e piccoli competono più equamente; gli utenti mantengono scelta e possibilità di cambiare.</p></article>
+      </div>
+    </section>
+
+    <section class="civics-section civics-connection" id="collegamento-lan">
+      <div class="section-kicker">02 — DAL PROGETTO LAN A INTERNET</div>
+      <div class="civics-heading civics-heading-split"><div><h2>Il frame viaggia.<br><em>Il principio lo accompagna.</em></h2></div><p class="section-lead">Nel nostro progetto osserviamo la consegna locale dei frame. La neutralità riguarda un’altra domanda: come il provider di accesso tratta il traffico Internet una volta che esce dalla rete dell’utente.</p></div>
+      <div class="civics-path" aria-label="Percorso didattico dal PC alla rete Internet e al servizio remoto">
+        <a class="civics-hop" href="/topologia.html"><span>01 · LA NOSTRA RETE</span><strong>PC e switch</strong><small>Topologia a stella</small></a>
+        <span class="civics-arrow" aria-hidden="true">→</span>
+        <a class="civics-hop" href="/frame.html"><span>02 · IL DATO</span><strong>Frame Ethernet</strong><small>MAC, payload, FCS</small></a>
+        <span class="civics-arrow" aria-hidden="true">→</span>
+        <div class="civics-hop civics-hop-isp"><span>03 · ACCESSO</span><strong>Rete dell’ISP</strong><small>Qui si pone il tema della neutralità</small></div>
+        <span class="civics-arrow" aria-hidden="true">→</span>
+        <div class="civics-hop"><span>04 · DESTINAZIONE</span><strong>Servizio online</strong><small>Sito, app o piattaforma</small></div>
+      </div>
+      <div class="civics-note"><span aria-hidden="true">↳</span><p><strong>Non confondere i livelli.</strong> Lo switch impara i MAC e inoltra frame nella LAN secondo la topologia: questo è forwarding locale, non una decisione commerciale dell’ISP tra servizi Internet. Per seguire le decisioni del livello Ethernet, <a href="/simulatore.html">apri il simulatore</a>.</p></div>
+    </section>
+
+    <section class="civics-section civics-risks">
+      <div class="section-kicker">03 — QUANDO IL TRAFFICO È TRATTATO IN MODO DIVERSO</div>
+      <div class="civics-heading civics-heading-split"><div><h2>Senza garanzie,<br><em>quali rischi?</em></h2></div><p class="section-lead">Le slide evidenziano alcune pratiche possibili e la tensione tra libertà di accesso, sostenibilità delle reti e qualità dei servizi.</p></div>
+      <div class="civics-risk-grid">
+        <article class="civics-risk-card"><span>01</span><h3>Priorità selettive</h3><p>Un operatore potrebbe favorire certi servizi, rallentare concorrenti o offrire corsie preferenziali a pagamento.</p></article>
+        <article class="civics-risk-card"><span>02</span><h3>Zero rating</h3><p>Alcune app non consumano i giga del piano, mentre altre sì. Sembra un vantaggio, ma può orientare la scelta verso i servizi inclusi e svantaggiare nuovi concorrenti.</p></article>
+        <article class="civics-risk-card"><span>03</span><h3>Internet a due velocità</h3><p>Se il vantaggio dipende da accordi o pagamenti, le opportunità possono differire per chi crea servizi e per chi li usa.</p></article>
+      </div>
+      <div class="civics-example"><div class="civics-example-tag">ESEMPIO DELLE SLIDE · ZERO RATING</div><div><h3>Due app di messaggistica, due trattamenti.</h3><p>Se WhatsApp non consuma traffico ma Telegram sì, l’offerta può spingere gli utenti verso la prima. La questione civica è chiedersi chi decide questa differenza, chi ne trae vantaggio e quali alternative restano accessibili. Le slide citano il caso Airtel Zero in India come esempio discusso e contestato.</p></div></div>
+    </section>
+
+    <section class="civics-section civics-balance">
+      <div class="section-kicker">04 — IL BILANCIAMENTO</div>
+      <div class="civics-heading civics-heading-split"><div><h2>Libertà e qualità:<br><em>un equilibrio da discutere.</em></h2></div><p class="section-lead">Le slide riportano anche le obiezioni degli operatori: gestire una rete complessa richiede investimenti e alcuni servizi sono particolarmente sensibili a ritardi o interruzioni.</p></div>
+      <div class="civics-balance-panel">
+        <div><span class="civics-index">ESIGENZE CITATE</span><h3>Telemedicina, auto connesse, emergenze</h3><p>Questi servizi possono richiedere bassa latenza e alta affidabilità. La loro importanza apre un confronto legittimo sulla gestione tecnica del traffico.</p></div>
+        <div class="civics-balance-divider" aria-hidden="true">↔</div>
+        <div><span class="civics-index">DOMANDA CIVICA</span><h3>Priorità tecnica o corsia commerciale?</h3><p>Chiediamoci se la differenziazione serve a un’esigenza concreta e trasparente o se favorisce un servizio a scapito dei concorrenti. Una necessità tecnica non è automaticamente una giustificazione per qualsiasi privilegio.</p></div>
+      </div>
+    </section>
+
+    <section class="civics-law">
+      <div class="civics-law-mark" aria-hidden="true">§</div>
+      <div><span class="civics-index">IL QUADRO INDICATO DALLE SLIDE</span><h2>Regole e responsabilità pubblica.</h2><p>Le slide richiamano il <strong>Regolamento (UE) 2015/2120</strong> a tutela dell’Internet aperto e il ruolo di <strong>AGCOM</strong> in Italia nella vigilanza sul rispetto del principio. Citano inoltre il dibattito statunitense, dove le regole FCC sono cambiate nel tempo.</p><p class="civics-law-note">Per lo zero rating, il punto da ricordare è la valutazione della discriminazione e degli effetti sui servizi: non basta chiamare un’offerta “gratuita” per renderla neutrale.</p></div>
+    </section>
+
+    <section class="civics-discussion">
+      <div class="section-kicker">05 — DISCUTI, ARGOMENTA, VALUTA</div>
+      <h2>La neutralità non è<br><em>solo una questione tecnica.</em></h2>
+      <p>È una scelta che tocca diritti, concorrenza, innovazione e responsabilità degli operatori. Parti da queste domande e sostieni le risposte con un esempio.</p>
+      <div class="civics-questions"><article><span>01</span><p>In quali casi un ISP potrebbe voler discriminare il traffico? Chi ne beneficia e chi rischia di essere escluso?</p></article><article><span>02</span><p>Una corsia prioritaria per un servizio di emergenza è la stessa cosa di una corsia a pagamento per uno streaming? Perché?</p></article><article><span>03</span><p>Lo zero rating aiuta tutti gli utenti allo stesso modo o può influenzare le loro scelte?</p></article></div>
+      <a class="button button-primary" href="/laboratorio.html">Torna al Laboratorio <span aria-hidden="true">↗</span></a>
+    </section>
+
+    <aside class="civics-sources" aria-label="Materiali di approfondimento indicati nelle slide">
+      <span class="civics-index">MATERIALI DI APPROFONDIMENTO INDICATI NELLE SLIDE</span>
+      <div><a href="https://www.rainews.it/archivio-rainews/media/net-neutrality-299dc8d4-54fd-497c-b317-152426b67e9f.html" target="_blank" rel="noopener noreferrer">RaiNews · Net Neutrality <span aria-hidden="true">↗</span></a><a href="https://www.youtube.com/watch?v=G7_Amzqz_9Y" target="_blank" rel="noopener noreferrer">Video di approfondimento <span aria-hidden="true">↗</span></a></div>
+      <p>Contenuti rielaborati dalle slide “Net Neutrality: un Internet aperto e libero” (Educazione Civica – Sistemi e Reti).</p>
+    </aside>
+  </main>
+  <footer class="site-footer"><a class="brand footer-brand" href="/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><b></b><b></b></span><span>LAN<span class="brand-light">LAB</span><small>RETI · PROGETTAZIONE DIDATTICA</small></span></a><p>Educazione civica · neutralità della rete<br>In dialogo con il progetto della LAN Ethernet.</p><span class="footer-version">LAN DESIGN NOTEBOOK <span>·</span> 2026</span></footer>
+</body>
+</html>

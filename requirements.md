@@ -10,6 +10,7 @@ Il sito è una guida didattica in italiano per progettare la LAN Ethernet della 
 - Consentire una simulazione reversibile a quattro step del tragitto PC-A → SW1 → core → Server-1 → core → SW1, con apprendimento dinamico, MAC table, lookup, flooding, forwarding selettivo e registro delle decisioni.
 - Descrivere scenari per unicast sconosciuto, broadcast e spostamento di un dispositivo su una nuova porta.
 - Confrontare hub e switch in termini di banda, collisioni, duplex, inoltro e scalabilità.
+- Aggiungere una pagina autonoma di Educazione civica sulla neutralità della rete, basata sulle slide fornite e collegata a topologia, frame Ethernet e simulatore, senza modificare i contenuti delle sezioni LAN già realizzate.
 - La pagina Panoramica introduce il progetto e offre collegamenti alle pagine tematiche. Topologia, Cablaggio, Frame Ethernet, Laboratorio, Simulatore, Scenari e Confronto hanno route separate.
 - La pagina Laboratorio è volutamente essenziale: presenta un solo pulsante «Avvia laboratorio» che apre il Simulatore.
 
