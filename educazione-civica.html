@@ -49,17 +49,17 @@
 
     <section class="civics-section civics-connection" id="collegamento-lan">
       <div class="section-kicker">02 — DAL PROGETTO LAN A INTERNET</div>
-      <div class="civics-heading civics-heading-split"><div><h2>Il frame viaggia.<br><em>Il principio lo accompagna.</em></h2></div><p class="section-lead">Nel nostro progetto osserviamo la consegna locale dei frame. La neutralità riguarda un’altra domanda: come il provider di accesso tratta il traffico Internet una volta che esce dalla rete dell’utente.</p></div>
-      <div class="civics-path" aria-label="Percorso didattico dal PC alla rete Internet e al servizio remoto">
-        <a class="civics-hop" href="/topologia.html"><span>01 · LA NOSTRA RETE</span><strong>PC e switch</strong><small>Topologia a stella</small></a>
+      <div class="civics-heading civics-heading-split"><div><h2>Il frame viaggia.<br><em>Il principio lo accompagna.</em></h2></div><p class="section-lead">Il progetto segue un caso preciso dentro la rete locale: PC-A → SW1 → SW-CORE → Server-1. La Net Neutrality entra in gioco quando una postazione raggiunge un servizio esterno e il traffico passa sulla rete dell’ISP.</p></div>
+      <div class="civics-path" aria-label="Dal percorso Ethernet locale del progetto a un accesso Internet ipotetico, non previsto nel brief">
+        <a class="civics-hop" href="/topologia.html"><span>01 · LA NOSTRA LAN</span><strong>PC-A · SW1 · core</strong><small>Topologia a stella progettata</small></a>
         <span class="civics-arrow" aria-hidden="true">→</span>
-        <a class="civics-hop" href="/frame.html"><span>02 · IL DATO</span><strong>Frame Ethernet</strong><small>MAC, payload, FCS</small></a>
+        <a class="civics-hop" href="/frame.html"><span>02 · CONSEGNA LOCALE</span><strong>Frame Ethernet</strong><small>MAC, payload, FCS · tratta locale</small></a>
         <span class="civics-arrow" aria-hidden="true">→</span>
-        <div class="civics-hop civics-hop-isp"><span>03 · ACCESSO</span><strong>Rete dell’ISP</strong><small>Qui si pone il tema della neutralità</small></div>
+        <div class="civics-hop civics-hop-isp"><span>03 · ESTENSIONE IPOTETICA</span><strong>Gateway → rete ISP</strong><small>Il router e l’accesso Internet non sono definiti nel brief</small></div>
         <span class="civics-arrow" aria-hidden="true">→</span>
-        <div class="civics-hop"><span>04 · DESTINAZIONE</span><strong>Servizio online</strong><small>Sito, app o piattaforma</small></div>
+        <div class="civics-hop"><span>04 · FUORI DALLA LAN</span><strong>Servizio online</strong><small>Sito, app o piattaforma remota</small></div>
       </div>
-      <div class="civics-note"><span aria-hidden="true">↳</span><p><strong>Non confondere i livelli.</strong> Lo switch impara i MAC e inoltra frame nella LAN secondo la topologia: questo è forwarding locale, non una decisione commerciale dell’ISP tra servizi Internet. Per seguire le decisioni del livello Ethernet, <a href="/simulatore.html">apri il simulatore</a>.</p></div>
+      <div class="civics-note"><span aria-hidden="true">↳</span><p><strong>Il collegamento, senza confondere i livelli.</strong> Nel progetto e nel <a href="/simulatore.html">simulatore</a> osserviamo lo switch che apprende i MAC e inoltra frame nella LAN, fino al Server-1. Il brief non specifica router, gateway o uplink Internet: il tratto verso l’ISP è un’estensione esplicativa, non un apparato aggiunto alla rete progettata. Il frame Ethernet vale sulla singola tratta; quando il traffico attraversa un router, viene creato un nuovo frame per il collegamento successivo. La neutralità riguarda invece il trattamento dei flussi Internet da parte dell’ISP. Vedi anche la <a href="/topologia.html">topologia</a> e i <a href="/frame.html">campi del frame</a>.</p></div>
     </section>
 
     <section class="civics-section civics-risks">
