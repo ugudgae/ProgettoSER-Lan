@@ -32,3 +32,26 @@
 /* Scheda autonoma Educazione civica nella Panoramica. */
 .route-card-civics{grid-column:2}
 @media(max-width:760px){.route-card-civics{grid-column:1/-1}}
+
+
+/* Pagina autonoma con l'archivio cronologico dei prompt. */
+.prompts-page{background:var(--paper)}
+.prompts-hero{padding:78px clamp(24px,9.3vw,150px) 84px;background:linear-gradient(112deg,#f4f5f1 0%,#f4f6f3 53%,#e8f0ee 100%);border-bottom:1px solid #e2e9e6;position:relative;overflow:hidden}
+.prompts-hero::before{content:'';position:absolute;left:0;top:0;width:5px;height:100%;background:var(--teal)}
+.prompts-hero-layout{display:grid;grid-template-columns:1fr auto;gap:40px;align-items:center;margin-top:18px}
+.prompts-hero h1{font-size:clamp(48px,6.2vw,76px);margin:0 0 18px}
+.prompts-hero-layout p{max-width:610px;margin:0;color:#6c8089;font-size:13px;line-height:1.85}
+.prompts-count{min-width:150px;min-height:130px;padding:19px 22px;border-left:2px solid var(--teal);display:flex;flex-direction:column;justify-content:center;gap:6px;background:rgba(255,255,255,.55)}
+.prompts-count strong{font:48px/1 var(--mono);letter-spacing:-.08em;color:var(--navy)}
+.prompts-count span{font:8px/1.7 var(--mono);letter-spacing:.1em;color:#71878c}
+.prompts-section{background:#fff}
+.prompts-heading{max-width:760px}
+.prompts-heading h2{font-size:clamp(34px,4vw,48px);margin:14px 0 10px}
+.prompts-heading .section-lead{margin-bottom:0}
+.prompt-list{list-style:none;max-width:1000px;margin:36px 0 0;padding:0;display:grid;gap:11px}
+.prompt-item{display:grid;grid-template-columns:44px 1fr;gap:16px;align-items:start;padding:19px 21px;background:#f8faf8;border:1px solid #e2e9e7;border-radius:8px;transition:border-color .2s,transform .2s}
+.prompt-item:hover{border-color:#9bd6cb;transform:translateY(-1px)}
+.prompt-number{width:31px;height:31px;border-radius:7px;display:grid;place-items:center;background:#e2f4ef;color:#168c80;font:9px var(--mono)}
+.prompt-item blockquote{margin:2px 0 0;color:#405967;font-size:11px;line-height:1.85;overflow-wrap:anywhere}
+@media(min-width:761px){.main-nav{gap:clamp(8px,.9vw,12px);font-size:10px}.main-nav a{font-size:10px}}
+@media(max-width:760px){.prompts-hero{padding:61px 24px 66px}.prompts-hero-layout{grid-template-columns:1fr;gap:22px}.prompts-hero h1{font-size:48px}.prompts-count{min-height:0;min-width:0;width:100%;padding:13px 16px;display:grid;grid-template-columns:auto 1fr;align-items:center;gap:13px}.prompts-count strong{font-size:35px}.prompts-count span br{display:none}.prompts-section{padding-top:64px;padding-bottom:70px}.prompt-list{margin-top:27px;gap:9px}.prompt-item{grid-template-columns:32px 1fr;gap:11px;padding:15px 13px}.prompt-number{width:27px;height:27px}.prompt-item blockquote{font-size:10px}}

@@ -24,4 +24,5 @@ Il sito è una guida didattica in italiano per progettare la LAN Ethernet della 
 ## Esperienza
 - Sito multipagina responsive con menu superiore persistente, indicazione della pagina attiva, link navigabili fra contenuti, tipografia e gerarchie leggibili.
 - Interazioni utilizzabili da mouse e tastiera, stati annunciabili, focus visibile e preferenza reduced-motion rispettata.
+- Aggiungere una pagina autonoma Prompt, raggiungibile dal menu e dalla Panoramica, con i messaggi di richiesta della conversazione in ordine cronologico e senza attribuzione ai mittenti.
 - Linguaggio tecnico accessibile, ma rigoroso; nessuna affermazione che la rete sia hardware testata o una configurazione Packet Tracer pronta.
